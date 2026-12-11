@@ -1,0 +1,12 @@
+{
+  "name": "geo-seo-zubair",
+  "description": "GEO 星最多的 skill：AI 引用度打分、品牌提及、AI 爬虫检查、llms.txt 生成、各 AI 平台优化、出提案报告。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "zubair-trabzada",
+    "url": "https://github.com/zubair-trabzada"
+  },
+  "homepage": "https://github.com/zubair-trabzada/geo-seo-claude",
+  "repository": "https://github.com/zubair-trabzada/geo-seo-claude",
+  "license": "MIT"
+}

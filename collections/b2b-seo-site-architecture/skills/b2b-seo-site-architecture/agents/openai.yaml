@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B 网站页面架构规划"
+  short_description: "从采购需求规划页面，将已译预览与当地需求融合，分别安排结构任务和 SEO"
+  default_prompt: "使用 $b2b-seo-site-architecture 读取本项目的「网站架构资料数据」，核对四类原件与各同行的报表。缺哪张表就告诉我从哪里导出、存在哪里。资料齐全后结合企业资料规划商业页面。独立小语种站先按当地原表形成 B，再对照已译站 A，交付可逐页确认的工作台 C。"

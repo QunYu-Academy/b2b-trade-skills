@@ -1,0 +1,12 @@
+{
+  "name": "florianbruniaux-google-search-console-mcp",
+  "description": "96 个工具：GSC、Bing、GA4、CrUX，附 31 个审计 skill（蚕食、索引、内链、AI Overviews 影响）。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "FlorianBruniaux",
+    "url": "https://github.com/FlorianBruniaux"
+  },
+  "homepage": "https://github.com/FlorianBruniaux/google-search-console-mcp",
+  "repository": "https://github.com/FlorianBruniaux/google-search-console-mcp",
+  "license": "MIT"
+}

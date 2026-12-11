@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lead Discovery Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "product_or_offer",
+    "target_market",
+    "customer_type",
+    "search_keywords"
+  ],
+  "properties": {
+    "product_or_offer": { "type": "string" },
+    "target_market": { "type": "string" },
+    "customer_type": { "type": "string" },
+    "search_keywords": {
+      "oneOf": [
+        { "type": "string" },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        }
+      ]
+    },
+    "must_include": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "exclude_terms": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "max_results": { "type": "integer", "minimum": 1, "maximum": 20 },
+    "notes": { "type": "string" },
+    "industry_lens": {
+      "type": "string",
+      "enum": ["auto", "industrial", "food", "consumer", "general"],
+      "default": "auto"
+    },
+    "seller_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "company_name": { "type": "string" },
+        "product_or_offer": { "type": "string" },
+        "product_categories": { "type": "array", "items": { "type": "string" } },
+        "target_customer_types": { "type": "array", "items": { "type": "string" } },
+        "target_industries": { "type": "array", "items": { "type": "string" } },
+        "value_propositions": { "type": "array", "items": { "type": "string" } },
+        "certifications": { "type": "array", "items": { "type": "string" } },
+        "proof_points": { "type": "array", "items": { "type": "string" } },
+        "authorized_materials": { "type": "array", "items": { "type": "string" } },
+        "excluded_customer_signals": { "type": "array", "items": { "type": "string" } },
+        "forbidden_claims": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "data_sources": {
+      "type": "array",
+      "description": "用户授权提供的数据源，如海关数据导出、展会名单、行业协会名单、企业 CRM/Excel 或历史成交数据。",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "source_type": {
+            "type": "string",
+            "description": "web/linkedin/customs/trade_show/association/crm/referral/manual_import 等。"
+          },
+          "source_name": { "type": "string" },
+          "authorization_status": {
+            "type": "string",
+            "description": "user_provided/authorized/public 等；私有或付费数据必须由用户授权。"
+          },
+          "input_format": { "type": "string" },
+          "source_url_or_note": { "type": "string" },
+          "field_mapping": { "type": "object" },
+          "records": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      }
+    }
+  }
+}

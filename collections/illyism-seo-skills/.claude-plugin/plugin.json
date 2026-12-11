@@ -1,0 +1,12 @@
+{
+  "name": "illyism-seo-skills",
+  "description": "30 个 SEO skill：技术 SEO 吐槽式审计、Ahrefs 调研、AI SEO 报告、博客翻新、内容覆盖、屏蔽 AI 爬虫等。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "Illyism",
+    "url": "https://github.com/Illyism"
+  },
+  "homepage": "https://github.com/Illyism/seo-skills",
+  "repository": "https://github.com/Illyism/seo-skills",
+  "license": "MIT"
+}

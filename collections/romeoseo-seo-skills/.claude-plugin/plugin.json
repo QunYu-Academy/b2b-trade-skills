@@ -1,0 +1,12 @@
+{
+  "name": "romeoseo-seo-skills",
+  "description": "50 个免费 SEO/AEO/GEO skill，有 AI 购物可见度、品牌事实、AI 流量分析等新方向。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "RomeoSEO",
+    "url": "https://github.com/RomeoSEO"
+  },
+  "homepage": "https://github.com/RomeoSEO/seo-skills",
+  "repository": "https://github.com/RomeoSEO/seo-skills",
+  "license": "MIT"
+}

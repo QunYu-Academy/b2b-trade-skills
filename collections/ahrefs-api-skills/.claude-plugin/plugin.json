@@ -1,0 +1,12 @@
+{
+  "name": "ahrefs-api-skills",
+  "description": "Ahrefs 官方 skill，教 AI 正确调用 Ahrefs API 和 Python SDK。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "ahrefs",
+    "url": "https://github.com/ahrefs"
+  },
+  "homepage": "https://github.com/ahrefs/ahrefs-api-skills",
+  "repository": "https://github.com/ahrefs/ahrefs-api-skills",
+  "license": "Apache-2.0"
+}

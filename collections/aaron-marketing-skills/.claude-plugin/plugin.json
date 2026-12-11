@@ -1,0 +1,12 @@
+{
+  "name": "aaron-marketing-skills",
+  "description": "120 个营销 skill，覆盖品牌叙事、SEO/GEO、社媒、邮件、付费广告、红人、新品发布 7 个方向，每个方向配审核关卡（如 CORE-EEAT 内容质量、CITE 域名可信度）。原 seo-geo-claude-skills 的…",
+  "version": "2026.12.11",
+  "author": {
+    "name": "aaron-he-zhu",
+    "url": "https://github.com/aaron-he-zhu"
+  },
+  "homepage": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+  "repository": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "amazon-sorftime-research-mcp-skill",
+  "description": "亚马逊选品 skill：Listing 分析、品类、关键词、差评、1688 找货源。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "liangdabiao",
+    "url": "https://github.com/liangdabiao"
+  },
+  "homepage": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill",
+  "repository": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill",
+  "license": "MIT"
+}

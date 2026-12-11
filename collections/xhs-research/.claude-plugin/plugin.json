@@ -1,0 +1,12 @@
+{
+  "name": "xhs-research",
+  "description": "小红书调研 skill，基于 last30days 和 xiaohongshu-mcp。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "kunhai1994",
+    "url": "https://github.com/kunhai1994"
+  },
+  "homepage": "https://github.com/kunhai1994/xhs-research",
+  "repository": "https://github.com/kunhai1994/xhs-research",
+  "license": "MIT"
+}

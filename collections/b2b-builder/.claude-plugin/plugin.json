@@ -1,0 +1,12 @@
+{
+  "name": "b2b-builder",
+  "description": "研究、设计、构建到发布一个带 CMS 的外贸 B2B 询盘网站：Next.js + Payload CMS，Vercel、Supabase、R2 交付。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "QunYu-Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "homepage": "https://github.com/QunYu-Academy/b2b-builder-skill",
+  "repository": "https://github.com/QunYu-Academy/b2b-builder-skill",
+  "license": "QunYu-Academy-owned"
+}

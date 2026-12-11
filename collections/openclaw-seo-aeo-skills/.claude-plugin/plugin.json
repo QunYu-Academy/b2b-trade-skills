@@ -1,0 +1,12 @@
+{
+  "name": "openclaw-seo-aeo-skills",
+  "description": "OpenClaw 用的 14 个 SEO/AEO skill：网站健康、从 Reddit/Quora 挖长尾问题、月报。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "jrr996shujin-png",
+    "url": "https://github.com/jrr996shujin-png"
+  },
+  "homepage": "https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills",
+  "repository": "https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills",
+  "license": "MIT"
+}

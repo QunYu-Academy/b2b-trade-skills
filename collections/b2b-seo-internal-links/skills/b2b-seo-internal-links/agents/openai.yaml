@@ -1,0 +1,4 @@
+interface:
+  display_name: "网站内链优化"
+  short_description: "逐页定位 WordPress 编辑入口，比较历次内链变化，分批更新与复核"
+  default_prompt: "用 $b2b-seo-internal-links 复查本站的编辑入口和链接关系，结合上次记录，选出本轮最值得补的一处正文链接。"

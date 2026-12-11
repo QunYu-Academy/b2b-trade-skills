@@ -1,0 +1,12 @@
+{
+  "name": "meta-ads-starter",
+  "description": "Meta 广告 + Claude Code 起步包：防封号、新账号预热、App 审核。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "thaleslaray",
+    "url": "https://github.com/thaleslaray"
+  },
+  "homepage": "https://github.com/thaleslaray/meta-ads-claude-starter",
+  "repository": "https://github.com/thaleslaray/meta-ads-claude-starter",
+  "license": "MIT"
+}

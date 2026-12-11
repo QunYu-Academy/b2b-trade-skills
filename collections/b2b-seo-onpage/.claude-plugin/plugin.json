@@ -1,0 +1,12 @@
+{
+  "name": "b2b-seo-onpage",
+  "description": "把已分给某页的采购关键词，落实到 SEO Title、H1、首屏和各节正文，可以只改一个标题，也可以整站按工作台优化。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "QunYu-Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "homepage": "https://github.com/QunYu-Academy/b2b-seo-onpage",
+  "repository": "https://github.com/QunYu-Academy/b2b-seo-onpage",
+  "license": "QunYu-Academy-owned"
+}

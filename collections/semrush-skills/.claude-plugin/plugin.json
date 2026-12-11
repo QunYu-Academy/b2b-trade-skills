@@ -1,0 +1,12 @@
+{
+  "name": "semrush-skills",
+  "description": "Semrush 官方 8 个 skill：外链审计、竞品差距、内容 brief、内链、关键词、Schema、SERP、技术审计。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "semrush",
+    "url": "https://github.com/semrush"
+  },
+  "homepage": "https://github.com/semrush/skills",
+  "repository": "https://github.com/semrush/skills",
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "seranking-seo-skills",
+  "description": "SE Ranking 官方 33 个 skill：内容 brief、AI 搜索占有率、本地 GMB、SEO+广告、代理商提案。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "seranking",
+    "url": "https://github.com/seranking"
+  },
+  "homepage": "https://github.com/seranking/seo-skills",
+  "repository": "https://github.com/seranking/seo-skills",
+  "license": "MIT"
+}

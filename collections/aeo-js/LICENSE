@@ -1,0 +1,6 @@
+MIT
+
+The upstream repository https://github.com/rubenmarcus/aeo.js has no root LICENSE file.
+Its license is declared in: package.json (checked at commit bd880fdab3437c47a20d9d9e90f781135359428c).
+Copyright belongs to the original authors of rubenmarcus/aeo.js.
+Full text: https://opensource.org/license/mit

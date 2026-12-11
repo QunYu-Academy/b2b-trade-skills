@@ -1,0 +1,12 @@
+{
+  "name": "humanizer-zh",
+  "description": "删掉中文文章里的空话、套话和模板腔，让文字读起来像人写的，同时不改事实、数字和作者的态度。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "op7418",
+    "url": "https://github.com/op7418"
+  },
+  "homepage": "https://github.com/op7418/Humanizer-zh",
+  "repository": "https://github.com/op7418/Humanizer-zh",
+  "license": "MIT"
+}

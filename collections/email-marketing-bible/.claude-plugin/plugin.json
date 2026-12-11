@@ -1,0 +1,12 @@
+{
+  "name": "email-marketing-bible",
+  "description": "SmartrMail 创始人写的邮件营销 skill：规划、写、审计、发送。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "CosmoBlk",
+    "url": "https://github.com/CosmoBlk"
+  },
+  "homepage": "https://github.com/CosmoBlk/email-marketing-bible",
+  "repository": "https://github.com/CosmoBlk/email-marketing-bible",
+  "license": "MIT"
+}

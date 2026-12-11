@@ -1,0 +1,12 @@
+{
+  "name": "semrush-cli-skill",
+  "description": "Semrush API 的 MCP 服务。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "mrkooblu",
+    "url": "https://github.com/mrkooblu"
+  },
+  "homepage": "https://github.com/mrkooblu/semrush-mcp",
+  "repository": "https://github.com/mrkooblu/semrush-mcp",
+  "license": "MIT"
+}

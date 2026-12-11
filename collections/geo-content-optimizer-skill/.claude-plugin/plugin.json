@@ -1,0 +1,12 @@
+{
+  "name": "geo-content-optimizer-skill",
+  "description": "中文 GEO 方法论 skill：让内容更容易被 ChatGPT、Perplexity 引用，带内容优化和 GEO 检查。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "liangdabiao",
+    "url": "https://github.com/liangdabiao"
+  },
+  "homepage": "https://github.com/liangdabiao/GEO-Content-Optimizer-Skill",
+  "repository": "https://github.com/liangdabiao/GEO-Content-Optimizer-Skill",
+  "license": "MIT"
+}

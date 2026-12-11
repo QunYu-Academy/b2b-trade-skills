@@ -1,0 +1,21 @@
+{
+  "total_exported": 2,
+  "customer_intel_inputs": [
+    {
+      "company_name": "Nordic Home Textile AB",
+      "person_name": "Nadia",
+      "email": "",
+      "company_website": "https://www.nordichometextile.example",
+      "country_or_market": "Sweden",
+      "notes": "Found via home textile search results | Evidence Summary: 当前候选主要基于官网和公开网页来源形成。建议动作：ready_for_screening。 | Match Reason: 证据等级 B：有官网主体线索；命中当前搜索策略中的目标关键词组合。 | Source URL: https://www.linkedin.com/company/nordic-home-textile-ab"
+    },
+    {
+      "company_name": "GreenHarvest Foods",
+      "person_name": "Anna",
+      "email": "anna@greenharvestfoods.com",
+      "company_website": "https://greenharvestfoods.com",
+      "country_or_market": "Poland",
+      "notes": "Looks ready for background research. | Evidence Summary: 当前候选主要基于官网、LinkedIn、1 条可见联系人线索形成。建议动作：ready_for_screening。 | Match Reason: 证据等级 A：有官网主体线索；有 LinkedIn 公司页线索；搜索结果出现可见联系人或角色线索。 | Source URL: https://greenharvestfoods.com/contact | LinkedIn URL: https://www.linkedin.com/company/greenharvestfoods"
+    }
+  ]
+}

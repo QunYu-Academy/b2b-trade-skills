@@ -1,0 +1,12 @@
+{
+  "name": "b2b-seo-internal-links",
+  "description": "从网站现有内容里找出值得加的那一条链接：来源页、原句、锚文本、目标页，以及读者点过去能解决什么问题。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "QunYu-Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "homepage": "https://github.com/QunYu-Academy/b2b-seo-internal-links",
+  "repository": "https://github.com/QunYu-Academy/b2b-seo-internal-links",
+  "license": "QunYu-Academy-owned"
+}

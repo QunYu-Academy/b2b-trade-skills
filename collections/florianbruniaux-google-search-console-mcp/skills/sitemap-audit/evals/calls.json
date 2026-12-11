@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "calls": {
+    "list_properties": [],
+    "batch_url_inspection": [
+      "site",
+      "urls"
+    ],
+    "check_indexing_issues": [
+      "site",
+      "urls"
+    ],
+    "sitemap_audit": [
+      "site",
+      "sitemap_url"
+    ],
+    "list_sitemaps": [
+      "site"
+    ],
+    "indexing_evidence_matrix": [
+      "site",
+      "urls",
+      "reports_json",
+      "snapshot_id",
+      "max_reports"
+    ]
+  },
+  "validation_scope": "declared workflow arguments, not native agent execution"
+}

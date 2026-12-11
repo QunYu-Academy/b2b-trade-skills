@@ -1,0 +1,12 @@
+{
+  "name": "baoyu-skills",
+  "description": "宝玉的 23 个内容 skill：文章配图、封面、漫画、图表、X 推文转 Markdown、发布到公众号/X。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "JimLiu",
+    "url": "https://github.com/JimLiu"
+  },
+  "homepage": "https://github.com/JimLiu/baoyu-skills",
+  "repository": "https://github.com/JimLiu/baoyu-skills",
+  "license": "MIT"
+}

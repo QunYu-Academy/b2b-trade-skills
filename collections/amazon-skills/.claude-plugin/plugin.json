@@ -1,0 +1,12 @@
+{
+  "name": "amazon-skills",
+  "description": "7 个亚马逊卖家 skill：选品、需求验证、Listing 健康检查、搜索词报告。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "zach22-1999",
+    "url": "https://github.com/zach22-1999"
+  },
+  "homepage": "https://github.com/zach22-1999/amazon-skills",
+  "repository": "https://github.com/zach22-1999/amazon-skills",
+  "license": "MIT"
+}

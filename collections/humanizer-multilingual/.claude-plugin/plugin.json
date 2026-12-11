@@ -1,0 +1,12 @@
+{
+  "name": "humanizer-multilingual",
+  "description": "20 种语言的外贸博客和网页去 AI 味、去套话、去翻译腔，参数、认证和关键词一个不改。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "QunYu-Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "homepage": "https://github.com/QunYu-Academy/humanizer-multilingual",
+  "repository": "https://github.com/QunYu-Academy/humanizer-multilingual",
+  "license": "MIT"
+}

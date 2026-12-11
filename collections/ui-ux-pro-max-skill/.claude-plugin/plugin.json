@@ -1,0 +1,12 @@
+{
+  "name": "ui-ux-pro-max-skill",
+  "description": "16 万星的 UI/UX 设计 skill：配色、字体、组件、设计系统。让独立站不再像模板。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "nextlevelbuilder",
+    "url": "https://github.com/nextlevelbuilder"
+  },
+  "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "license": "MIT"
+}

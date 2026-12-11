@@ -1,0 +1,12 @@
+{
+  "name": "ads-creative-skill",
+  "description": "自动生成广告创意：品牌 DNA、模板生成。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "aidityasadhakim",
+    "url": "https://github.com/aidityasadhakim"
+  },
+  "homepage": "https://github.com/aidityasadhakim/ads-creative-skill",
+  "repository": "https://github.com/aidityasadhakim/ads-creative-skill",
+  "license": "MIT"
+}

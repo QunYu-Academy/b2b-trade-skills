@@ -1,0 +1,12 @@
+{
+  "name": "agentic-seo-skills",
+  "description": "把 SEO 做成一套运营系统：项目 Wiki、DataForSEO 流程、内容 brief、E-E-A-T、内链、关键词。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "conversion-agency",
+    "url": "https://github.com/conversion-agency"
+  },
+  "homepage": "https://github.com/conversion-agency/agentic-seo-skills",
+  "repository": "https://github.com/conversion-agency/agentic-seo-skills",
+  "license": "MIT"
+}

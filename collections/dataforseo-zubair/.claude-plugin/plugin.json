@@ -1,0 +1,12 @@
+{
+  "name": "dataforseo-zubair",
+  "description": "基于 DataForSEO 数据的 13 个 skill + 5 个子 agent：关键词、外链、排名、竞品、内容差距、出报告。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "zubair-trabzada",
+    "url": "https://github.com/zubair-trabzada"
+  },
+  "homepage": "https://github.com/zubair-trabzada/dataforseo-claude",
+  "repository": "https://github.com/zubair-trabzada/dataforseo-claude",
+  "license": "MIT"
+}

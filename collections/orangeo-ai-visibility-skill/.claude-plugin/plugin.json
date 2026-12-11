@@ -1,0 +1,12 @@
+{
+  "name": "orangeo-ai-visibility-skill",
+  "description": "AI 可见度体检：robots.txt、llms.txt、Schema、引用信号逐项检查。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "OranAi-Ltd",
+    "url": "https://github.com/OranAi-Ltd"
+  },
+  "homepage": "https://github.com/OranAi-Ltd/orangeo-ai-visibility-skill",
+  "repository": "https://github.com/OranAi-Ltd/orangeo-ai-visibility-skill",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "b2b-seo-site-architecture",
+  "description": "把产品目录、关键词原表和同行页面交给 Codex，规划外贸网站要建哪些页、每页承接哪些采购词，交付可逐页确认的工作台。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "QunYu-Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "homepage": "https://github.com/QunYu-Academy/b2b-seo-site-architecture",
+  "repository": "https://github.com/QunYu-Academy/b2b-seo-site-architecture",
+  "license": "QunYu-Academy-owned"
+}

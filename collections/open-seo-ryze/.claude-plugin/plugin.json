@@ -1,0 +1,12 @@
+{
+  "name": "open-seo-ryze",
+  "description": "8 个 SEO skill：审计、关键词、排名追踪、外链、竞品差距、AI 可见度、SEO 与广告对比。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "Ryze-AI-Adgent",
+    "url": "https://github.com/Ryze-AI-Adgent"
+  },
+  "homepage": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "repository": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "localseoskills",
+  "description": "40 个本地 SEO skill：Google 商家资料优化、Bing Places、Apple 商家、本地 AI 搜索。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "garrettjsmith",
+    "url": "https://github.com/garrettjsmith"
+  },
+  "homepage": "https://github.com/garrettjsmith/localseoskills",
+  "repository": "https://github.com/garrettjsmith/localseoskills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "surendranb-gsc-mcp-skills",
+  "description": "Google Search Console MCP，附 5 个分析 skill（品牌可见度、意图分段、引用机会）。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "surendranb",
+    "url": "https://github.com/surendranb"
+  },
+  "homepage": "https://github.com/surendranb/google-search-console-mcp",
+  "repository": "https://github.com/surendranb/google-search-console-mcp",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "seo-promt-master",
+  "description": "零依赖的 SEO/GEO 审计 CLI，同时是 agent skill，可直接生成 Markdown 报告。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "umutxyp",
+    "url": "https://github.com/umutxyp"
+  },
+  "homepage": "https://github.com/umutxyp/Seo-Promt-Master",
+  "repository": "https://github.com/umutxyp/Seo-Promt-Master",
+  "license": "MIT"
+}

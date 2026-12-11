@@ -1,0 +1,12 @@
+{
+  "name": "xiaohongshu-mcp-skills",
+  "description": "配合上面 MCP 的 9 个 skill：内容规划、搜索、互动、发布。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "autoclaw-cc",
+    "url": "https://github.com/autoclaw-cc"
+  },
+  "homepage": "https://github.com/autoclaw-cc/xiaohongshu-mcp-skills",
+  "repository": "https://github.com/autoclaw-cc/xiaohongshu-mcp-skills",
+  "license": "MIT"
+}

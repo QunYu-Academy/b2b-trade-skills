@@ -1,0 +1,12 @@
+{
+  "name": "product-seo",
+  "description": "用你自己的 Search Console 数据找增长机会，目标是从搜索带来注册/询盘。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "tipsai",
+    "url": "https://github.com/tipsai"
+  },
+  "homepage": "https://github.com/tipsai/product-seo",
+  "repository": "https://github.com/tipsai/product-seo",
+  "license": "MIT"
+}

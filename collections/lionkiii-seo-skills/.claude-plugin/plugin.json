@@ -1,0 +1,12 @@
+{
+  "name": "lionkiii-seo-skills",
+  "description": "42 个 SEO 命令，大量对接 Ahrefs（外链、断链、DR 历史、内容差距）和 GSC。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "lionkiii",
+    "url": "https://github.com/lionkiii"
+  },
+  "homepage": "https://github.com/lionkiii/claude-seo-skills",
+  "repository": "https://github.com/lionkiii/claude-seo-skills",
+  "license": "MIT"
+}

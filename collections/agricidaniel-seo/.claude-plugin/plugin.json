@@ -1,0 +1,12 @@
+{
+  "name": "agricidaniel-seo",
+  "description": "SEO 领域星最多的 skill：40 个子 skill + 子 agent，覆盖技术 SEO、E-E-A-T、Schema、GEO、电商 SEO、外链、内容 brief、Ahrefs/DataForSEO 对接。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "AgriciDaniel",
+    "url": "https://github.com/AgriciDaniel"
+  },
+  "homepage": "https://github.com/AgriciDaniel/claude-seo",
+  "repository": "https://github.com/AgriciDaniel/claude-seo",
+  "license": "MIT"
+}

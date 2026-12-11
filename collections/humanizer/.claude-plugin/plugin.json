@@ -1,0 +1,12 @@
+{
+  "name": "humanizer",
+  "description": "把 AI 写的英文改得像人写的，不改原意。Humanizer-zh 参考的英文原版，GitHub 上 7 万多星。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "blader",
+    "url": "https://github.com/blader"
+  },
+  "homepage": "https://github.com/blader/humanizer",
+  "repository": "https://github.com/blader/humanizer",
+  "license": "MIT"
+}

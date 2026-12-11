@@ -1,0 +1,12 @@
+{
+  "name": "youtube-seo-skills",
+  "description": "YouTube SEO 8 个 skill：频道审计、关键词、标题描述优化、缩略图、竞品。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "deeployCO",
+    "url": "https://github.com/deeployCO"
+  },
+  "homepage": "https://github.com/deeployCO/youtube-seo-skills",
+  "repository": "https://github.com/deeployCO/youtube-seo-skills",
+  "license": "MIT"
+}

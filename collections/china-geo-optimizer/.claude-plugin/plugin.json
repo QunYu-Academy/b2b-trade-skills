@@ -1,0 +1,12 @@
+{
+  "name": "china-geo-optimizer",
+  "description": "针对国内 AI（Kimi、豆包、DeepSeek、文心、通义）的 GEO 优化 skill。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "esncy",
+    "url": "https://github.com/esncy"
+  },
+  "homepage": "https://github.com/esncy/china-geo-optimizer",
+  "repository": "https://github.com/esncy/china-geo-optimizer",
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+{
+  "brand": "Acme",
+  "category": "CRM software",
+  "market": "US / English",
+  "url": "https://example.com",
+  "score": 72,
+  "grade": "Good",
+  "scores": {
+    "ai_access": 15,
+    "technical_clarity": 25,
+    "citation_readiness": 17,
+    "competitive_coverage": 15
+  },
+  "signals": {
+    "schema_types": ["Organization", "WebSite", "SoftwareApplication"],
+    "third_party_sources": ["github.com", "producthunt.com"]
+  },
+  "robots": {
+    "visibility_blocked_bots": [],
+    "training_blocked_bots": ["GPTBot"]
+  },
+  "prompts": {
+    "category_discovery": ["best CRM software for US / English buyers in 2026"],
+    "brand_evaluation": ["is Acme a good choice for CRM software"],
+    "competitor_comparison": ["Acme vs HubSpot"]
+  }
+}

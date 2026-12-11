@@ -1,0 +1,12 @@
+{
+  "name": "aeo-js",
+  "description": "让网站被 ChatGPT、Claude、Perplexity 读懂：检查并生成 llms.txt 等文件。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "rubenmarcus",
+    "url": "https://github.com/rubenmarcus"
+  },
+  "homepage": "https://github.com/rubenmarcus/aeo.js",
+  "repository": "https://github.com/rubenmarcus/aeo.js",
+  "license": "MIT"
+}

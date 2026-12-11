@@ -1,0 +1,52 @@
+[submodule "linked/coldiq-s-gtm-skills"]
+	path = linked/coldiq-s-gtm-skills
+	url = https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills.git
+	shallow = true
+[submodule "linked/seo-geo-aeo-skill"]
+	path = linked/seo-geo-aeo-skill
+	url = https://github.com/SNLabat/SEO-GEO-AEO-Skill.git
+	shallow = true
+[submodule "linked/extruct-ai-gtm-skills"]
+	path = linked/extruct-ai-gtm-skills
+	url = https://github.com/extruct-ai/gtm-skills.git
+	shallow = true
+[submodule "linked/cross-border-ecommerce-skills"]
+	path = linked/cross-border-ecommerce-skills
+	url = https://github.com/noique/cross-border-ecommerce-skills.git
+	shallow = true
+[submodule "linked/xiaohongshu-skills"]
+	path = linked/xiaohongshu-skills
+	url = https://github.com/freestylefly/xiaohongshu-skills.git
+	shallow = true
+[submodule "linked/jackzhang1314-b2b-fast-builder"]
+	path = linked/jackzhang1314-b2b-fast-builder
+	url = https://github.com/jackzhang1314/b2b-fast-builder.git
+	shallow = true
+[submodule "linked/superleads"]
+	path = linked/superleads
+	url = https://github.com/fleixweb/superleads.git
+	shallow = true
+[submodule "linked/foreign-trade-lead-agent"]
+	path = linked/foreign-trade-lead-agent
+	url = https://github.com/zhangruiying12138-web/foreign-trade-lead-agent.git
+	shallow = true
+[submodule "linked/meta-ads-skill"]
+	path = linked/meta-ads-skill
+	url = https://github.com/Varnan-Tech/meta-ads-skill.git
+	shallow = true
+[submodule "linked/foreign-trade-dev-skill"]
+	path = linked/foreign-trade-dev-skill
+	url = https://github.com/hongjunte/foreign-trade-dev-skill.git
+	shallow = true
+[submodule "linked/amazon-listing-skill"]
+	path = linked/amazon-listing-skill
+	url = https://github.com/OnestarQQ/amazon-listing-skill.git
+	shallow = true
+[submodule "linked/competitor-analysis-skill"]
+	path = linked/competitor-analysis-skill
+	url = https://github.com/LunaGeller/competitor-analysis-skill.git
+	shallow = true
+[submodule "linked/foreign-trade-customer-background-check"]
+	path = linked/foreign-trade-customer-background-check
+	url = https://github.com/Elvinaskill/foreign-trade-customer-background-check.git
+	shallow = true

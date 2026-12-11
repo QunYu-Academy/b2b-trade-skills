@@ -1,0 +1,12 @@
+{
+  "name": "opc-skills",
+  "description": "一人公司 skill：Reddit/X 调研、找域名、做 logo 和 banner、SEO/GEO、Product Hunt。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "ReScienceLab",
+    "url": "https://github.com/ReScienceLab"
+  },
+  "homepage": "https://github.com/ReScienceLab/opc-skills",
+  "repository": "https://github.com/ReScienceLab/opc-skills",
+  "license": "Apache-2.0"
+}

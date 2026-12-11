@@ -1,0 +1,12 @@
+{
+  "name": "aeo-skills",
+  "description": "23 个 AEO（答案引擎优化）skill：AI Overview 模拟、引用差距、竞品监控、实体。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "psyduckler",
+    "url": "https://github.com/psyduckler"
+  },
+  "homepage": "https://github.com/psyduckler/aeo-skills",
+  "repository": "https://github.com/psyduckler/aeo-skills",
+  "license": "MIT"
+}

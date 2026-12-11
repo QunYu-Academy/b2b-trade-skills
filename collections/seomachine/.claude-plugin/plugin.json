@@ -1,0 +1,12 @@
+{
+  "name": "seomachine",
+  "description": "一个专门写长篇 SEO 博客的 Claude Code 工作区，含调研、写作、优化、发布命令和 26 个营销 skill。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "TheCraigHewitt",
+    "url": "https://github.com/TheCraigHewitt"
+  },
+  "homepage": "https://github.com/TheCraigHewitt/seomachine",
+  "repository": "https://github.com/TheCraigHewitt/seomachine",
+  "license": "MIT"
+}

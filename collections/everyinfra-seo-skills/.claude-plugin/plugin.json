@@ -1,0 +1,12 @@
+{
+  "name": "everyinfra-seo-skills",
+  "description": "全球 SEO/GEO skill，带 18 个国家市场入口、56 个脚本，适合做多国家、多语言站。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "everyinfra",
+    "url": "https://github.com/everyinfra"
+  },
+  "homepage": "https://github.com/everyinfra/seo-skills",
+  "repository": "https://github.com/everyinfra/seo-skills",
+  "license": "Apache-2.0"
+}

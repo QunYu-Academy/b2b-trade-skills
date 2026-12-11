@@ -1,0 +1,937 @@
+{
+  "name": "b2b-trade-skills",
+  "owner": {
+    "name": "QunYu Academy",
+    "url": "https://qunyuai.com"
+  },
+  "metadata": {
+    "description": "群鱼学院整理的 B2B 外贸 Skill 合集：建站、SEO、GEO、内容、广告、社媒、获客、开发信、成交。",
+    "version": "2026.12.11"
+  },
+  "plugins": [
+    {
+      "name": "b2b-design-kit",
+      "source": "./collections/b2b-design-kit",
+      "description": "把网站视觉实验室里拖好的页面结构，做成能点开、能改的整页 HTML 预览，确认后交给 WordPress Builder 建站。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "群鱼学院"
+      },
+      "homepage": "https://github.com/Miraclemin/b2b-design-kit",
+      "license": "QunYu-Academy-owned",
+      "category": "brand"
+    },
+    {
+      "name": "b2b-seo-site-architecture",
+      "source": "./collections/b2b-seo-site-architecture",
+      "description": "把产品目录、关键词原表和同行页面交给 Codex，规划外贸网站要建哪些页、每页承接哪些采购词，交付可逐页确认的工作台。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "群鱼学院"
+      },
+      "homepage": "https://github.com/QunYu-Academy/b2b-seo-site-architecture",
+      "license": "QunYu-Academy-owned",
+      "category": "seo"
+    },
+    {
+      "name": "b2b-seo-onpage",
+      "source": "./collections/b2b-seo-onpage",
+      "description": "把已分给某页的采购关键词，落实到 SEO Title、H1、首屏和各节正文，可以只改一个标题，也可以整站按工作台优化。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "群鱼学院"
+      },
+      "homepage": "https://github.com/QunYu-Academy/b2b-seo-onpage",
+      "license": "QunYu-Academy-owned",
+      "category": "seo"
+    },
+    {
+      "name": "b2b-seo-internal-links",
+      "source": "./collections/b2b-seo-internal-links",
+      "description": "从网站现有内容里找出值得加的那一条链接：来源页、原句、锚文本、目标页，以及读者点过去能解决什么问题。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "群鱼学院"
+      },
+      "homepage": "https://github.com/QunYu-Academy/b2b-seo-internal-links",
+      "license": "QunYu-Academy-owned",
+      "category": "seo"
+    },
+    {
+      "name": "b2b-fast-builder",
+      "source": "./collections/b2b-fast-builder",
+      "description": "用 AI 建设和维护多个细分产品站、小语种站：完整静态 HTML、无需 CMS，询盘先存档再邮件通知，可从免费额度起步。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "群鱼学院"
+      },
+      "homepage": "https://github.com/QunYu-Academy/b2b-fast-builder",
+      "license": "QunYu-Academy-owned",
+      "category": "site"
+    },
+    {
+      "name": "b2b-builder",
+      "source": "./collections/b2b-builder",
+      "description": "研究、设计、构建到发布一个带 CMS 的外贸 B2B 询盘网站：Next.js + Payload CMS，Vercel、Supabase、R2 交付。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "群鱼学院"
+      },
+      "homepage": "https://github.com/QunYu-Academy/b2b-builder-skill",
+      "license": "QunYu-Academy-owned",
+      "category": "site"
+    },
+    {
+      "name": "humanizer-multilingual",
+      "source": "./collections/humanizer-multilingual",
+      "description": "20 种语言的外贸博客和网页去 AI 味、去套话、去翻译腔，参数、认证和关键词一个不改。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "群鱼学院"
+      },
+      "homepage": "https://github.com/QunYu-Academy/humanizer-multilingual",
+      "license": "MIT",
+      "category": "content"
+    },
+    {
+      "name": "humanizer-zh",
+      "source": "./collections/humanizer-zh",
+      "description": "删掉中文文章里的空话、套话和模板腔，让文字读起来像人写的，同时不改事实、数字和作者的态度。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "歸藏（op7418）"
+      },
+      "homepage": "https://github.com/op7418/Humanizer-zh",
+      "license": "MIT",
+      "category": "content"
+    },
+    {
+      "name": "humanizer",
+      "source": "./collections/humanizer",
+      "description": "把 AI 写的英文改得像人写的，不改原意。Humanizer-zh 参考的英文原版，GitHub 上 7 万多星。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "Siqi Chen（blader）"
+      },
+      "homepage": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "category": "content"
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "source": "./collections/ui-ux-pro-max-skill",
+      "description": "16 万星的 UI/UX 设计 skill：配色、字体、组件、设计系统。让独立站不再像模板。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "nextlevelbuilder"
+      },
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "category": "brand"
+    },
+    {
+      "name": "last30days-skill",
+      "source": "./collections/last30days-skill",
+      "description": "研究任何话题最近 30 天在 Reddit、X、YouTube、TikTok 上的讨论。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "mvanhorn"
+      },
+      "homepage": "https://github.com/mvanhorn/last30days-skill",
+      "license": "MIT",
+      "category": "market"
+    },
+    {
+      "name": "marketingskills",
+      "source": "./collections/marketingskills",
+      "description": "营销类星最多：53 个 skill，CRO、文案、SEO、AI SEO、广告、冷邮件、定价、落地页、竞品、分析。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "coreyhaines31"
+      },
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "category": "content"
+    },
+    {
+      "name": "vercel-labs-agent-skills",
+      "source": "./collections/vercel-labs-agent-skills",
+      "description": "Vercel 官方：React 最佳实践、网页设计规范、部署到 Vercel。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "vercel-labs"
+      },
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "license": "MIT",
+      "category": "site"
+    },
+    {
+      "name": "agricidaniel-seo",
+      "source": "./collections/agricidaniel-seo",
+      "description": "SEO 领域星最多的 skill：40 个子 skill + 子 agent，覆盖技术 SEO、E-E-A-T、Schema、GEO、电商 SEO、外链、内容 brief、Ahrefs/DataForSEO 对接。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "AgriciDaniel"
+      },
+      "homepage": "https://github.com/AgriciDaniel/claude-seo",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "baoyu-skills",
+      "source": "./collections/baoyu-skills",
+      "description": "宝玉的 23 个内容 skill：文章配图、封面、漫画、图表、X 推文转 Markdown、发布到公众号/X。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "JimLiu"
+      },
+      "homepage": "https://github.com/JimLiu/baoyu-skills",
+      "license": "MIT",
+      "category": "brand"
+    },
+    {
+      "name": "geo-seo-zubair",
+      "source": "./collections/geo-seo-zubair",
+      "description": "GEO 星最多的 skill：AI 引用度打分、品牌提及、AI 爬虫检查、llms.txt 生成、各 AI 平台优化、出提案报告。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "zubair-trabzada"
+      },
+      "homepage": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "open-seo-ryze",
+      "source": "./collections/open-seo-ryze",
+      "description": "8 个 SEO skill：审计、关键词、排名追踪、外链、竞品差距、AI 可见度、SEO 与广告对比。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "Ryze-AI-Adgent"
+      },
+      "homepage": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "marketing-engineering-skills",
+      "source": "./collections/marketing-engineering-skills",
+      "description": "49 个营销 skill，偏投放：账户结构审查、广告文案变体、预算分配、归因、异常检测、AI 可见度。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "Ryze-AI-Adgent"
+      },
+      "homepage": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+      "license": "MIT",
+      "category": "ads"
+    },
+    {
+      "name": "seomachine",
+      "source": "./collections/seomachine",
+      "description": "一个专门写长篇 SEO 博客的 Claude Code 工作区，含调研、写作、优化、发布命令和 26 个营销 skill。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "TheCraigHewitt"
+      },
+      "homepage": "https://github.com/TheCraigHewitt/seomachine",
+      "license": "MIT",
+      "category": "content"
+    },
+    {
+      "name": "aaron-marketing-skills",
+      "source": "./collections/aaron-marketing-skills",
+      "description": "120 个营销 skill，覆盖品牌叙事、SEO/GEO、社媒、邮件、付费广告、红人、新品发布 7 个方向，每个方向配审核关卡（如 CORE-EEAT 内容质量、CITE 域名可信度）。原 seo-geo-claude-skills 的…",
+      "version": "2026.12.11",
+      "author": {
+        "name": "aaron-he-zhu"
+      },
+      "homepage": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "license": "Apache-2.0",
+      "category": "content"
+    },
+    {
+      "name": "apify-agent-skills",
+      "source": "./collections/apify-agent-skills",
+      "description": "Apify 官方 skill，含万能爬虫。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "apify"
+      },
+      "homepage": "https://github.com/apify/agent-skills",
+      "license": "Apache-2.0",
+      "category": "market"
+    },
+    {
+      "name": "wordpress-agent-skills",
+      "source": "./collections/wordpress-agent-skills",
+      "description": "WordPress 官方 skill：区块、主题、插件开发。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "WordPress"
+      },
+      "homepage": "https://github.com/WordPress/agent-skills",
+      "license": "GPL-2.0-or-later",
+      "category": "site"
+    },
+    {
+      "name": "illyism-seo-skills",
+      "source": "./collections/illyism-seo-skills",
+      "description": "30 个 SEO skill：技术 SEO 吐槽式审计、Ahrefs 调研、AI SEO 报告、博客翻新、内容覆盖、屏蔽 AI 爬虫等。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "Illyism"
+      },
+      "homepage": "https://github.com/Illyism/seo-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "opc-skills",
+      "source": "./collections/opc-skills",
+      "description": "一人公司 skill：Reddit/X 调研、找域名、做 logo 和 banner、SEO/GEO、Product Hunt。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "ReScienceLab"
+      },
+      "homepage": "https://github.com/ReScienceLab/opc-skills",
+      "license": "Apache-2.0",
+      "category": "market"
+    },
+    {
+      "name": "amazon-sorftime-research-mcp-skill",
+      "source": "./collections/amazon-sorftime-research-mcp-skill",
+      "description": "亚马逊选品 skill：Listing 分析、品类、关键词、差评、1688 找货源。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "liangdabiao"
+      },
+      "homepage": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill",
+      "license": "MIT",
+      "category": "market"
+    },
+    {
+      "name": "deep-research-199bio",
+      "source": "./collections/deep-research-199bio",
+      "description": "8 阶段深度调研 skill，带来源可信度打分。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "199-biotechnologies"
+      },
+      "homepage": "https://github.com/199-biotechnologies/claude-deep-research-skill",
+      "license": "MIT",
+      "category": "market"
+    },
+    {
+      "name": "kostja94-marketing-skills",
+      "source": "./collections/kostja94-marketing-skills",
+      "description": "160+ 营销 skill，SEO 部分最细：40+ 类页面（关于我们、404、对比页、FAQ…）各有写法，还有社媒、红人、联盟营销。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "kostja94"
+      },
+      "homepage": "https://github.com/kostja94/marketing-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "everyinfra-seo-skills",
+      "source": "./collections/everyinfra-seo-skills",
+      "description": "全球 SEO/GEO skill，带 18 个国家市场入口、56 个脚本，适合做多国家、多语言站。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "everyinfra"
+      },
+      "homepage": "https://github.com/everyinfra/seo-skills",
+      "license": "Apache-2.0",
+      "category": "seo"
+    },
+    {
+      "name": "shopify-ai-toolkit",
+      "source": "./collections/shopify-ai-toolkit",
+      "description": "Shopify 官方 AI 工具包，23 个 skill：后台管理、主题、Hydrogen、Functions、自定义数据。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "Shopify"
+      },
+      "homepage": "https://github.com/Shopify/Shopify-AI-Toolkit",
+      "license": "MIT",
+      "category": "site"
+    },
+    {
+      "name": "seo-promt-master",
+      "source": "./collections/seo-promt-master",
+      "description": "零依赖的 SEO/GEO 审计 CLI，同时是 agent skill，可直接生成 Markdown 报告。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "umutxyp"
+      },
+      "homepage": "https://github.com/umutxyp/Seo-Promt-Master",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "email-marketing-bible",
+      "source": "./collections/email-marketing-bible",
+      "description": "SmartrMail 创始人写的邮件营销 skill：规划、写、审计、发送。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "CosmoBlk"
+      },
+      "homepage": "https://github.com/CosmoBlk/email-marketing-bible",
+      "license": "MIT",
+      "category": "email"
+    },
+    {
+      "name": "xiaohongshu-mcp-skills",
+      "source": "./collections/xiaohongshu-mcp-skills",
+      "description": "配合上面 MCP 的 9 个 skill：内容规划、搜索、互动、发布。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "autoclaw-cc"
+      },
+      "homepage": "https://github.com/autoclaw-cc/xiaohongshu-mcp-skills",
+      "license": "MIT",
+      "category": "social"
+    },
+    {
+      "name": "amazon-skills",
+      "source": "./collections/amazon-skills",
+      "description": "7 个亚马逊卖家 skill：选品、需求验证、Listing 健康检查、搜索词报告。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "zach22-1999"
+      },
+      "homepage": "https://github.com/zach22-1999/amazon-skills",
+      "license": "MIT",
+      "category": "market"
+    },
+    {
+      "name": "dataforseo-mcp-skill",
+      "source": "./collections/dataforseo-mcp-skill",
+      "description": "DataForSEO 官方 MCP：关键词、SERP、外链、站内审计数据，按量计费，便宜。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "dataforseo"
+      },
+      "homepage": "https://github.com/dataforseo/mcp-server-typescript",
+      "license": "Apache-2.0",
+      "category": "data"
+    },
+    {
+      "name": "geo-content-optimizer-skill",
+      "source": "./collections/geo-content-optimizer-skill",
+      "description": "中文 GEO 方法论 skill：让内容更容易被 ChatGPT、Perplexity 引用，带内容优化和 GEO 检查。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "liangdabiao"
+      },
+      "homepage": "https://github.com/liangdabiao/GEO-Content-Optimizer-Skill",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "seranking-seo-skills",
+      "source": "./collections/seranking-seo-skills",
+      "description": "SE Ranking 官方 33 个 skill：内容 brief、AI 搜索占有率、本地 GMB、SEO+广告、代理商提案。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "seranking"
+      },
+      "homepage": "https://github.com/seranking/seo-skills",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "egeoagents",
+      "source": "./collections/egeoagents",
+      "description": "GEO/AEO 工具包：内容打分、Schema 生成、竞品分析、循环优化。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "mverab"
+      },
+      "homepage": "https://github.com/mverab/eGEOagents",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "resend-skills",
+      "source": "./collections/resend-skills",
+      "description": "Resend 官方：发收邮件、React Email 模板、邮件最佳实践。独立站询盘通知可用。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "resend"
+      },
+      "homepage": "https://github.com/resend/resend-skills",
+      "license": "MIT",
+      "category": "email"
+    },
+    {
+      "name": "firecrawl-skills",
+      "source": "./collections/firecrawl-skills",
+      "description": "Firecrawl 官方 37 个 skill：搜索、抓取、爬站、浏览器交互。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "firecrawl"
+      },
+      "homepage": "https://github.com/firecrawl/skills",
+      "license": "ISC",
+      "category": "market"
+    },
+    {
+      "name": "dataforseo-zubair",
+      "source": "./collections/dataforseo-zubair",
+      "description": "基于 DataForSEO 数据的 13 个 skill + 5 个子 agent：关键词、外链、排名、竞品、内容差距、出报告。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "zubair-trabzada"
+      },
+      "homepage": "https://github.com/zubair-trabzada/dataforseo-claude",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "firmable-mcp-gtm-skills",
+      "source": "./collections/firmable-mcp-gtm-skills",
+      "description": "22 个 GTM skill：账户简报、找相似客户、采购委员会、拓展信号。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "Firmable"
+      },
+      "homepage": "https://github.com/Firmable/firmable-mcp-gtm-skills",
+      "license": "MIT",
+      "category": "leads"
+    },
+    {
+      "name": "localseoskills",
+      "source": "./collections/localseoskills",
+      "description": "40 个本地 SEO skill：Google 商家资料优化、Bing Places、Apple 商家、本地 AI 搜索。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "garrettjsmith"
+      },
+      "homepage": "https://github.com/garrettjsmith/localseoskills",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "aeo-js",
+      "source": "./collections/aeo-js",
+      "description": "让网站被 ChatGPT、Claude、Perplexity 读懂：检查并生成 llms.txt 等文件。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "rubenmarcus"
+      },
+      "homepage": "https://github.com/rubenmarcus/aeo.js",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "orangeo-ai-visibility-skill",
+      "source": "./collections/orangeo-ai-visibility-skill",
+      "description": "AI 可见度体检：robots.txt、llms.txt、Schema、引用信号逐项检查。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "OranAi-Ltd"
+      },
+      "homepage": "https://github.com/OranAi-Ltd/orangeo-ai-visibility-skill",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "smart-trade-ai",
+      "source": "./collections/smart-trade-ai",
+      "description": "45 个外贸 B2B skill：找客户、OSINT 背调、开发信、单证、合规，覆盖全流程。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "chefroger"
+      },
+      "homepage": "https://github.com/chefroger/smart-trade-ai",
+      "license": "AGPL-3.0",
+      "category": "leads"
+    },
+    {
+      "name": "ultimate-seo-geo",
+      "source": "./collections/ultimate-seo-geo",
+      "description": "SEO+GEO 打分审计，覆盖 AI Overviews 等 AI 搜索可见度。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "mykpono"
+      },
+      "homepage": "https://github.com/mykpono/ultimate-seo-geo",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "seo-party-skills",
+      "source": "./collections/seo-party-skills",
+      "description": "10 个实验性 SEO skill：反推对手 SEO/GEO、找客户用的关键词、免费工具引流、钱页。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "every-app"
+      },
+      "homepage": "https://github.com/every-app/seo-party-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "marketing-research-ishwarjha",
+      "source": "./collections/marketing-research-ishwarjha",
+      "description": "结构化营销调研：竞品分析、客户画像、定位。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "ishwarjha"
+      },
+      "homepage": "https://github.com/ishwarjha/claude-marketing-research-skill",
+      "license": "Apache-2.0",
+      "category": "market"
+    },
+    {
+      "name": "30x-seo",
+      "source": "./collections/30x-seo",
+      "description": "23 个 SEO skill：架构、内链蚕食、内容审计、外链、AI 可见度，命名统一、说明完整。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "norahe0304-art"
+      },
+      "homepage": "https://github.com/norahe0304-art/30x-seo",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "agentic-seo-skills",
+      "source": "./collections/agentic-seo-skills",
+      "description": "把 SEO 做成一套运营系统：项目 Wiki、DataForSEO 流程、内容 brief、E-E-A-T、内链、关键词。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "conversion-agency"
+      },
+      "homepage": "https://github.com/conversion-agency/agentic-seo-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "seo-turbo",
+      "source": "./collections/seo-turbo",
+      "description": "审计→修复→发布一条龙的 12 个 skill，接真实 Google 数据。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "BoxiBoxi"
+      },
+      "homepage": "https://github.com/BoxiBoxi/seo-turbo",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "xhs-research",
+      "source": "./collections/xhs-research",
+      "description": "小红书调研 skill，基于 last30days 和 xiaohongshu-mcp。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "kunhai1994"
+      },
+      "homepage": "https://github.com/kunhai1994/xhs-research",
+      "license": "MIT",
+      "category": "social"
+    },
+    {
+      "name": "surendranb-gsc-mcp-skills",
+      "source": "./collections/surendranb-gsc-mcp-skills",
+      "description": "Google Search Console MCP，附 5 个分析 skill（品牌可见度、意图分段、引用机会）。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "surendranb"
+      },
+      "homepage": "https://github.com/surendranb/google-search-console-mcp",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "apollo-mcp-plugin",
+      "source": "./collections/apollo-mcp-plugin",
+      "description": "Apollo 官方插件：找潜客、补全联系人、加进序列、分析。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "apolloio"
+      },
+      "homepage": "https://github.com/apolloio/apollo-mcp-plugin",
+      "license": "MIT",
+      "category": "leads"
+    },
+    {
+      "name": "semrush-cli-skill",
+      "source": "./collections/semrush-cli-skill",
+      "description": "Semrush API 的 MCP 服务。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "mrkooblu"
+      },
+      "homepage": "https://github.com/mrkooblu/semrush-mcp",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "product-seo",
+      "source": "./collections/product-seo",
+      "description": "用你自己的 Search Console 数据找增长机会，目标是从搜索带来注册/询盘。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "tipsai"
+      },
+      "homepage": "https://github.com/tipsai/product-seo",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "email-marketing-skills",
+      "source": "./collections/email-marketing-skills",
+      "description": "Poptin 出品的 21 个邮件营销 skill，按行业和职能分（电商、自动化、分群）。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "email-marketing-skills-hub"
+      },
+      "homepage": "https://github.com/email-marketing-skills-hub/email-marketing-skills",
+      "license": "MIT",
+      "category": "email"
+    },
+    {
+      "name": "youtube-seo-skills",
+      "source": "./collections/youtube-seo-skills",
+      "description": "YouTube SEO 8 个 skill：频道审计、关键词、标题描述优化、缩略图、竞品。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "deeployCO"
+      },
+      "homepage": "https://github.com/deeployCO/youtube-seo-skills",
+      "license": "MIT",
+      "category": "social"
+    },
+    {
+      "name": "studiohawk-seo-skills",
+      "source": "./collections/studiohawk-seo-skills",
+      "description": "SEO 代理商 StudioHawk 出品，公开了主题权威地图、评价证明整理两个 skill。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "lhitches"
+      },
+      "homepage": "https://github.com/lhitches/claude-seo-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "florianbruniaux-google-search-console-mcp",
+      "source": "./collections/florianbruniaux-google-search-console-mcp",
+      "description": "96 个工具：GSC、Bing、GA4、CrUX，附 31 个审计 skill（蚕食、索引、内链、AI Overviews 影响）。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "FlorianBruniaux"
+      },
+      "homepage": "https://github.com/FlorianBruniaux/google-search-console-mcp",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "local-falcon-skills",
+      "source": "./collections/local-falcon-skills",
+      "description": "Local Falcon 本地 SEO 网格排名 MCP。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "local-falcon"
+      },
+      "homepage": "https://github.com/local-falcon/mcp",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "osint-agent",
+      "source": "./collections/osint-agent",
+      "description": "外贸防骗和背调：识别骗子客户、皮包供应商，一条命令出 OSINT 调查报告。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "FONGBEE"
+      },
+      "homepage": "https://github.com/FONGBEE/osint-agent",
+      "license": "MIT",
+      "category": "leads"
+    },
+    {
+      "name": "seojuice-skills",
+      "source": "./collections/seojuice-skills",
+      "description": "14 个 SEO skill：诊断、提速、建主题群、内链修复、网站迁移、本地排名、AI 优化。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "calm-north"
+      },
+      "homepage": "https://github.com/calm-north/seojuice-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "lionkiii-seo-skills",
+      "source": "./collections/lionkiii-seo-skills",
+      "description": "42 个 SEO 命令，大量对接 Ahrefs（外链、断链、DR 历史、内容差距）和 GSC。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "lionkiii"
+      },
+      "homepage": "https://github.com/lionkiii/claude-seo-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "mangools-seo-skills",
+      "source": "./collections/mangools-seo-skills",
+      "description": "Mangools 官方的关键词调研流水线：关键词、竞品差距、按优先级排的内容计划。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "mangools"
+      },
+      "homepage": "https://github.com/mangools/seo-skills",
+      "license": "MIT",
+      "category": "data"
+    },
+    {
+      "name": "meta-ads-starter",
+      "source": "./collections/meta-ads-starter",
+      "description": "Meta 广告 + Claude Code 起步包：防封号、新账号预热、App 审核。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "thaleslaray"
+      },
+      "homepage": "https://github.com/thaleslaray/meta-ads-claude-starter",
+      "license": "MIT",
+      "category": "ads"
+    },
+    {
+      "name": "semrush-skills",
+      "source": "./collections/semrush-skills",
+      "description": "Semrush 官方 8 个 skill：外链审计、竞品差距、内容 brief、内链、关键词、Schema、SERP、技术审计。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "semrush"
+      },
+      "homepage": "https://github.com/semrush/skills",
+      "license": "Apache-2.0",
+      "category": "seo"
+    },
+    {
+      "name": "geo-seo-skills",
+      "source": "./collections/geo-seo-skills",
+      "description": "11 个 GEO/AEO skill：实体差距、llms.txt 校验、AI 爬虫审计、GA4 里的 ChatGPT 流量、Reddit AI 可见度。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "zhuyansen"
+      },
+      "homepage": "https://github.com/zhuyansen/geo-seo-skills",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "china-geo-optimizer",
+      "source": "./collections/china-geo-optimizer",
+      "description": "针对国内 AI（Kimi、豆包、DeepSeek、文心、通义）的 GEO 优化 skill。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "esncy"
+      },
+      "homepage": "https://github.com/esncy/china-geo-optimizer",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "ads-creative-skill",
+      "source": "./collections/ads-creative-skill",
+      "description": "自动生成广告创意：品牌 DNA、模板生成。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "aidityasadhakim"
+      },
+      "homepage": "https://github.com/aidityasadhakim/ads-creative-skill",
+      "license": "MIT",
+      "category": "ads"
+    },
+    {
+      "name": "romeoseo-seo-skills",
+      "source": "./collections/romeoseo-seo-skills",
+      "description": "50 个免费 SEO/AEO/GEO skill，有 AI 购物可见度、品牌事实、AI 流量分析等新方向。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "RomeoSEO"
+      },
+      "homepage": "https://github.com/RomeoSEO/seo-skills",
+      "license": "MIT",
+      "category": "seo"
+    },
+    {
+      "name": "ahrefs-api-skills",
+      "source": "./collections/ahrefs-api-skills",
+      "description": "Ahrefs 官方 skill，教 AI 正确调用 Ahrefs API 和 Python SDK。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "ahrefs"
+      },
+      "homepage": "https://github.com/ahrefs/ahrefs-api-skills",
+      "license": "Apache-2.0",
+      "category": "data"
+    },
+    {
+      "name": "trade-skills-collection",
+      "source": "./collections/trade-skills-collection",
+      "description": "外贸主动开发 skill 合集：客户搜索、线索整理、背调、开发信、竞品监控、组合链路。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "FloydTang"
+      },
+      "homepage": "https://github.com/FloydTang/trade-skills-collection",
+      "license": "MIT",
+      "category": "leads"
+    },
+    {
+      "name": "aeo-skills",
+      "source": "./collections/aeo-skills",
+      "description": "23 个 AEO（答案引擎优化）skill：AI Overview 模拟、引用差距、竞品监控、实体。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "psyduckler"
+      },
+      "homepage": "https://github.com/psyduckler/aeo-skills",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "dsh-waimao",
+      "source": "./collections/dsh-waimao",
+      "description": "DeepSeek Harness 的外贸插件：Google 三层搜客、WhatsApp 客服、邮件跟进、报价 PDF。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "shine-233"
+      },
+      "homepage": "https://github.com/shine-233/dsh-waimao",
+      "license": "MIT",
+      "category": "deal"
+    },
+    {
+      "name": "openclaw-seo-aeo-skills",
+      "source": "./collections/openclaw-seo-aeo-skills",
+      "description": "OpenClaw 用的 14 个 SEO/AEO skill：网站健康、从 Reddit/Quora 挖长尾问题、月报。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "jrr996shujin-png"
+      },
+      "homepage": "https://github.com/jrr996shujin-png/openclaw-seo-aeo-skills",
+      "license": "MIT",
+      "category": "geo"
+    },
+    {
+      "name": "b2b-lead-intel",
+      "source": "./collections/b2b-lead-intel",
+      "description": "客户背调与开发情报 skill：8 阶段流程、5 维 100 分评级、客户速览卡。",
+      "version": "2026.12.11",
+      "author": {
+        "name": "thetu385-creator"
+      },
+      "homepage": "https://github.com/thetu385-creator/b2b-lead-intel",
+      "license": "MIT",
+      "category": "leads"
+    }
+  ]
+}

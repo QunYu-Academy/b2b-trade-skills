@@ -1,0 +1,12 @@
+{
+  "name": "firmable-mcp-gtm-skills",
+  "description": "22 个 GTM skill：账户简报、找相似客户、采购委员会、拓展信号。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "Firmable",
+    "url": "https://github.com/Firmable"
+  },
+  "homepage": "https://github.com/Firmable/firmable-mcp-gtm-skills",
+  "repository": "https://github.com/Firmable/firmable-mcp-gtm-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,37 @@
+{
+  "product_or_offer": "washed linen table textile",
+  "target_market": "Germany",
+  "customer_type": "brand",
+  "industry_lens": "consumer",
+  "seller_context": {
+    "product_or_offer": "washed linen table textile",
+    "product_categories": [
+      "washed linen tablecloths",
+      "linen napkins"
+    ],
+    "target_customer_types": [
+      "design-led home textile brands with private-label collections"
+    ],
+    "value_propositions": [
+      "small-batch sampling",
+      "custom colors",
+      "washed linen production"
+    ],
+    "excluded_customer_signals": [
+      "consumer-only retailer with no private-label activity"
+    ]
+  },
+  "search_keywords": [
+    "table linen brand",
+    "home textile collections"
+  ],
+  "must_include": [
+    "design"
+  ],
+  "exclude_terms": [
+    "job"
+  ],
+  "max_results": 4,
+  "notes": "Prefer design-led brands.",
+  "fixtures_json": "客户搜索skill/examples/textile-fixtures.json"
+}

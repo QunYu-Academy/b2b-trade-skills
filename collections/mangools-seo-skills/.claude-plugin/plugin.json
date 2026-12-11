@@ -1,0 +1,12 @@
+{
+  "name": "mangools-seo-skills",
+  "description": "Mangools 官方的关键词调研流水线：关键词、竞品差距、按优先级排的内容计划。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "mangools",
+    "url": "https://github.com/mangools"
+  },
+  "homepage": "https://github.com/mangools/seo-skills",
+  "repository": "https://github.com/mangools/seo-skills",
+  "license": "MIT"
+}

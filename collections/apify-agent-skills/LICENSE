@@ -1,0 +1,6 @@
+Apache-2.0
+
+The upstream repository https://github.com/apify/agent-skills has no root LICENSE file.
+Its license is declared in: README (checked at commit 64aa987a6c6d1609a09aa6ed717c5ba8687e1392).
+Copyright belongs to the original authors of apify/agent-skills.
+Full text: https://www.apache.org/licenses/LICENSE-2.0

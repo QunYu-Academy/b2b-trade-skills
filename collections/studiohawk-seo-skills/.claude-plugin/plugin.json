@@ -1,0 +1,12 @@
+{
+  "name": "studiohawk-seo-skills",
+  "description": "SEO 代理商 StudioHawk 出品，公开了主题权威地图、评价证明整理两个 skill。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "lhitches",
+    "url": "https://github.com/lhitches"
+  },
+  "homepage": "https://github.com/lhitches/claude-seo-skills",
+  "repository": "https://github.com/lhitches/claude-seo-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "b2b-design-kit",
+  "description": "把网站视觉实验室里拖好的页面结构，做成能点开、能改的整页 HTML 预览，确认后交给 WordPress Builder 建站。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "Miraclemin",
+    "url": "https://github.com/Miraclemin"
+  },
+  "homepage": "https://github.com/Miraclemin/b2b-design-kit",
+  "repository": "https://github.com/Miraclemin/b2b-design-kit",
+  "license": "QunYu-Academy-owned"
+}

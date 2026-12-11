@@ -1,0 +1,12 @@
+{
+  "name": "shopify-ai-toolkit",
+  "description": "Shopify 官方 AI 工具包，23 个 skill：后台管理、主题、Hydrogen、Functions、自定义数据。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "Shopify",
+    "url": "https://github.com/Shopify"
+  },
+  "homepage": "https://github.com/Shopify/Shopify-AI-Toolkit",
+  "repository": "https://github.com/Shopify/Shopify-AI-Toolkit",
+  "license": "MIT"
+}

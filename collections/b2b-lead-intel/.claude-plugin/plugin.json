@@ -1,0 +1,12 @@
+{
+  "name": "b2b-lead-intel",
+  "description": "客户背调与开发情报 skill：8 阶段流程、5 维 100 分评级、客户速览卡。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "thetu385-creator",
+    "url": "https://github.com/thetu385-creator"
+  },
+  "homepage": "https://github.com/thetu385-creator/b2b-lead-intel",
+  "repository": "https://github.com/thetu385-creator/b2b-lead-intel",
+  "license": "MIT"
+}

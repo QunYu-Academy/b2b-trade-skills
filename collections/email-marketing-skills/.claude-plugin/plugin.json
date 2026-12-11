@@ -1,0 +1,12 @@
+{
+  "name": "email-marketing-skills",
+  "description": "Poptin 出品的 21 个邮件营销 skill，按行业和职能分（电商、自动化、分群）。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "email-marketing-skills-hub",
+    "url": "https://github.com/email-marketing-skills-hub"
+  },
+  "homepage": "https://github.com/email-marketing-skills-hub/email-marketing-skills",
+  "repository": "https://github.com/email-marketing-skills-hub/email-marketing-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "trade-skills-collection",
+  "description": "外贸主动开发 skill 合集：客户搜索、线索整理、背调、开发信、竞品监控、组合链路。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "FloydTang",
+    "url": "https://github.com/FloydTang"
+  },
+  "homepage": "https://github.com/FloydTang/trade-skills-collection",
+  "repository": "https://github.com/FloydTang/trade-skills-collection",
+  "license": "MIT"
+}

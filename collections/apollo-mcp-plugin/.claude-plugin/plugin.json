@@ -1,0 +1,12 @@
+{
+  "name": "apollo-mcp-plugin",
+  "description": "Apollo 官方插件：找潜客、补全联系人、加进序列、分析。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "apolloio",
+    "url": "https://github.com/apolloio"
+  },
+  "homepage": "https://github.com/apolloio/apollo-mcp-plugin",
+  "repository": "https://github.com/apolloio/apollo-mcp-plugin",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "seo-party-skills",
+  "description": "10 个实验性 SEO skill：反推对手 SEO/GEO、找客户用的关键词、免费工具引流、钱页。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "every-app",
+    "url": "https://github.com/every-app"
+  },
+  "homepage": "https://github.com/every-app/seo-party-skills",
+  "repository": "https://github.com/every-app/seo-party-skills",
+  "license": "MIT"
+}

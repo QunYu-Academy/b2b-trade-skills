@@ -1,0 +1,12 @@
+{
+  "name": "resend-skills",
+  "description": "Resend 官方：发收邮件、React Email 模板、邮件最佳实践。独立站询盘通知可用。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "resend",
+    "url": "https://github.com/resend"
+  },
+  "homepage": "https://github.com/resend/resend-skills",
+  "repository": "https://github.com/resend/resend-skills",
+  "license": "MIT"
+}

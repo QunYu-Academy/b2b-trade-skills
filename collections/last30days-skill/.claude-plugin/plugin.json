@@ -1,0 +1,12 @@
+{
+  "name": "last30days-skill",
+  "description": "研究任何话题最近 30 天在 Reddit、X、YouTube、TikTok 上的讨论。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "mvanhorn",
+    "url": "https://github.com/mvanhorn"
+  },
+  "homepage": "https://github.com/mvanhorn/last30days-skill",
+  "repository": "https://github.com/mvanhorn/last30days-skill",
+  "license": "MIT"
+}

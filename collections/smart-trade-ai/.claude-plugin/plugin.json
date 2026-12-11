@@ -1,0 +1,12 @@
+{
+  "name": "smart-trade-ai",
+  "description": "45 个外贸 B2B skill：找客户、OSINT 背调、开发信、单证、合规，覆盖全流程。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "chefroger",
+    "url": "https://github.com/chefroger"
+  },
+  "homepage": "https://github.com/chefroger/smart-trade-ai",
+  "repository": "https://github.com/chefroger/smart-trade-ai",
+  "license": "AGPL-3.0"
+}

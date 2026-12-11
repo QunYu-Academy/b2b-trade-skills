@@ -1,0 +1,12 @@
+{
+  "name": "b2b-fast-builder",
+  "description": "用 AI 建设和维护多个细分产品站、小语种站：完整静态 HTML、无需 CMS，询盘先存档再邮件通知，可从免费额度起步。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "QunYu-Academy",
+    "url": "https://github.com/QunYu-Academy"
+  },
+  "homepage": "https://github.com/QunYu-Academy/b2b-fast-builder",
+  "repository": "https://github.com/QunYu-Academy/b2b-fast-builder",
+  "license": "QunYu-Academy-owned"
+}

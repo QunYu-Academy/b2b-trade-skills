@@ -1,0 +1,12 @@
+{
+  "name": "osint-agent",
+  "description": "外贸防骗和背调：识别骗子客户、皮包供应商，一条命令出 OSINT 调查报告。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "FONGBEE",
+    "url": "https://github.com/FONGBEE"
+  },
+  "homepage": "https://github.com/FONGBEE/osint-agent",
+  "repository": "https://github.com/FONGBEE/osint-agent",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "egeoagents",
+  "description": "GEO/AEO 工具包：内容打分、Schema 生成、竞品分析、循环优化。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "mverab",
+    "url": "https://github.com/mverab"
+  },
+  "homepage": "https://github.com/mverab/eGEOagents",
+  "repository": "https://github.com/mverab/eGEOagents",
+  "license": "MIT"
+}

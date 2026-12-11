@@ -1,0 +1,12 @@
+{
+  "name": "ultimate-seo-geo",
+  "description": "SEO+GEO 打分审计，覆盖 AI Overviews 等 AI 搜索可见度。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "mykpono",
+    "url": "https://github.com/mykpono"
+  },
+  "homepage": "https://github.com/mykpono/ultimate-seo-geo",
+  "repository": "https://github.com/mykpono/ultimate-seo-geo",
+  "license": "MIT"
+}

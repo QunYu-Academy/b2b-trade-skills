@@ -1,0 +1,12 @@
+{
+  "name": "firecrawl-skills",
+  "description": "Firecrawl 官方 37 个 skill：搜索、抓取、爬站、浏览器交互。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "firecrawl",
+    "url": "https://github.com/firecrawl"
+  },
+  "homepage": "https://github.com/firecrawl/skills",
+  "repository": "https://github.com/firecrawl/skills",
+  "license": "ISC"
+}

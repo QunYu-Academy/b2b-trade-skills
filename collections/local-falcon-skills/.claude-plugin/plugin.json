@@ -1,0 +1,12 @@
+{
+  "name": "local-falcon-skills",
+  "description": "Local Falcon 本地 SEO 网格排名 MCP。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "local-falcon",
+    "url": "https://github.com/local-falcon"
+  },
+  "homepage": "https://github.com/local-falcon/mcp",
+  "repository": "https://github.com/local-falcon/mcp",
+  "license": "MIT"
+}

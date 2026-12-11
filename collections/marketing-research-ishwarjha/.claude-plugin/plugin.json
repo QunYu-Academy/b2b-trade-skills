@@ -1,0 +1,12 @@
+{
+  "name": "marketing-research-ishwarjha",
+  "description": "结构化营销调研：竞品分析、客户画像、定位。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "ishwarjha",
+    "url": "https://github.com/ishwarjha"
+  },
+  "homepage": "https://github.com/ishwarjha/claude-marketing-research-skill",
+  "repository": "https://github.com/ishwarjha/claude-marketing-research-skill",
+  "license": "Apache-2.0"
+}

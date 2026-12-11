@@ -1,0 +1,12 @@
+{
+  "name": "deep-research-199bio",
+  "description": "8 阶段深度调研 skill，带来源可信度打分。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "199-biotechnologies",
+    "url": "https://github.com/199-biotechnologies"
+  },
+  "homepage": "https://github.com/199-biotechnologies/claude-deep-research-skill",
+  "repository": "https://github.com/199-biotechnologies/claude-deep-research-skill",
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "wordpress-agent-skills",
+  "description": "WordPress 官方 skill：区块、主题、插件开发。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "WordPress",
+    "url": "https://github.com/WordPress"
+  },
+  "homepage": "https://github.com/WordPress/agent-skills",
+  "repository": "https://github.com/WordPress/agent-skills",
+  "license": "GPL-2.0-or-later"
+}

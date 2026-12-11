@@ -1,0 +1,12 @@
+{
+  "name": "seojuice-skills",
+  "description": "14 个 SEO skill：诊断、提速、建主题群、内链修复、网站迁移、本地排名、AI 优化。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "calm-north",
+    "url": "https://github.com/calm-north"
+  },
+  "homepage": "https://github.com/calm-north/seojuice-skills",
+  "repository": "https://github.com/calm-north/seojuice-skills",
+  "license": "MIT"
+}

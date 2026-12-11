@@ -1,0 +1,12 @@
+{
+  "name": "seo-turbo",
+  "description": "审计→修复→发布一条龙的 12 个 skill，接真实 Google 数据。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "BoxiBoxi",
+    "url": "https://github.com/BoxiBoxi"
+  },
+  "homepage": "https://github.com/BoxiBoxi/seo-turbo",
+  "repository": "https://github.com/BoxiBoxi/seo-turbo",
+  "license": "MIT"
+}

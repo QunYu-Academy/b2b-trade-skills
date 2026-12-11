@@ -1,0 +1,12 @@
+{
+  "name": "marketing-engineering-skills",
+  "description": "49 个营销 skill，偏投放：账户结构审查、广告文案变体、预算分配、归因、异常检测、AI 可见度。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "Ryze-AI-Adgent",
+    "url": "https://github.com/Ryze-AI-Adgent"
+  },
+  "homepage": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "repository": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "license": "MIT"
+}

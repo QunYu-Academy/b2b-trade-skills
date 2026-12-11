@@ -1,0 +1,12 @@
+{
+  "name": "dataforseo-mcp-skill",
+  "description": "DataForSEO 官方 MCP：关键词、SERP、外链、站内审计数据，按量计费，便宜。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "dataforseo",
+    "url": "https://github.com/dataforseo"
+  },
+  "homepage": "https://github.com/dataforseo/mcp-server-typescript",
+  "repository": "https://github.com/dataforseo/mcp-server-typescript",
+  "license": "Apache-2.0"
+}

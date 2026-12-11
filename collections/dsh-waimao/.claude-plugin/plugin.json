@@ -1,0 +1,12 @@
+{
+  "name": "dsh-waimao",
+  "description": "DeepSeek Harness 的外贸插件：Google 三层搜客、WhatsApp 客服、邮件跟进、报价 PDF。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "shine-233",
+    "url": "https://github.com/shine-233"
+  },
+  "homepage": "https://github.com/shine-233/dsh-waimao",
+  "repository": "https://github.com/shine-233/dsh-waimao",
+  "license": "MIT"
+}

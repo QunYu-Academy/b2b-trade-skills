@@ -1,0 +1,6 @@
+interface:
+  display_name: "B2B Builder"
+  short_description: "用固定最佳实践构建可运营、可收询盘的外贸 B2B 网站"
+  default_prompt: "使用 $b2b-builder 先用小白语言说明七阶段建站旅程，再从产品名称研究买家与范围，完成三套四页视觉方向；随后从四个真实校准页开始只构建最终 Next.js 网站，并通过当前环境的直接预览或透明代理展示。先用 fixture 完成全部唯一核心模板和整站回顾，再反推 CMS 字段并接入最终 Supabase/R2/Payload，只初始化一次可长期使用的管理员；继续交付中英双语、询盘与 Vercel Preview，并只在获得授权后正式发布。"
+policy:
+  allow_implicit_invocation: true

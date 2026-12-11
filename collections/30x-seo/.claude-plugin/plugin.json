@@ -1,0 +1,12 @@
+{
+  "name": "30x-seo",
+  "description": "23 个 SEO skill：架构、内链蚕食、内容审计、外链、AI 可见度，命名统一、说明完整。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "norahe0304-art",
+    "url": "https://github.com/norahe0304-art"
+  },
+  "homepage": "https://github.com/norahe0304-art/30x-seo",
+  "repository": "https://github.com/norahe0304-art/30x-seo",
+  "license": "MIT"
+}

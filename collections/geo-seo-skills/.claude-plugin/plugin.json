@@ -1,0 +1,12 @@
+{
+  "name": "geo-seo-skills",
+  "description": "11 个 GEO/AEO skill：实体差距、llms.txt 校验、AI 爬虫审计、GA4 里的 ChatGPT 流量、Reddit AI 可见度。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "zhuyansen",
+    "url": "https://github.com/zhuyansen"
+  },
+  "homepage": "https://github.com/zhuyansen/geo-seo-skills",
+  "repository": "https://github.com/zhuyansen/geo-seo-skills",
+  "license": "MIT"
+}

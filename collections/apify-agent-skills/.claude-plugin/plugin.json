@@ -1,0 +1,12 @@
+{
+  "name": "apify-agent-skills",
+  "description": "Apify 官方 skill，含万能爬虫。",
+  "version": "2026.12.11",
+  "author": {
+    "name": "apify",
+    "url": "https://github.com/apify"
+  },
+  "homepage": "https://github.com/apify/agent-skills",
+  "repository": "https://github.com/apify/agent-skills",
+  "license": "Apache-2.0"
+}
